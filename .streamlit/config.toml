@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+[theme]
+base = "light"
+
+[client]
+toolbarMode = "viewer"

@@ -1,0 +1,4 @@
+data_bersih.csv berasal dari IDSMSA.csv yang diunduh 26 Desember 2026 dari Mendeley Data, DOI 10.17632/tn4vzs8tdw.3 (versi 3), lisensi CC BY 4.0.
+SHA-256 IDSMSA.csv: 46f817c3442538036ef2b35a1e962f1395459cb9336686d4aac0298befb29fa4
+Sitasi: Hartanto, J., Liundi, T., Sutoyo, R., & Andangsari, E. W. (2025). ID-SMSA: Indonesian stock market dataset for sentiment analysis. Data in Brief, 60, 111571.
+Perubahan dari data asli: teks dibersihkan, 101 tweet salinan dibuang, dan hanya kolom teks serta label yang disimpan.
